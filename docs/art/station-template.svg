@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="410" viewBox="0 0 400 410">
+  <!-- MOAT // OS station sprite template (see ART_SPEC.md). Hide this layer before export. -->
+  <rect width="400" height="410" fill="none" stroke="#94a3b8" stroke-dasharray="6 6" />
+  <!-- floor plate: 2:1 isometric diamond, centre (200, 280) -->
+  <polygon points="27,280 200,180 373,280 200,380" fill="rgba(34,211,238,0.12)" stroke="#22d3ee" stroke-width="2" />
+  <line x1="27" y1="280" x2="373" y2="280" stroke="#22d3ee" stroke-opacity="0.4" />
+  <line x1="200" y1="180" x2="200" y2="380" stroke="#22d3ee" stroke-opacity="0.4" />
+  <!-- port positions: keep these edge midpoints clear -->
+  <circle cx="113.4" cy="230" r="7" fill="#e2e8f0" stroke="#0f172a" stroke-width="2" />
+  <text x="70" y="214" font-family="sans-serif" font-size="12" fill="#475569">input (upstream)</text>
+  <circle cx="286.6" cy="330" r="7" fill="#22d3ee" stroke="#0f172a" stroke-width="2" />
+  <text x="250" y="356" font-family="sans-serif" font-size="12" fill="#475569">output (downstream)</text>
+  <text x="200" y="24" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">tall props may rise up to here</text>
+</svg>

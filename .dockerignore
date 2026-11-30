@@ -1,0 +1,10 @@
+node_modules
+dist
+.git
+.claude
+.impeccable
+.rtfm
+art-raw
+*.tsbuildinfo
+moat_os_complete_software_requirements_document*.md
+logs

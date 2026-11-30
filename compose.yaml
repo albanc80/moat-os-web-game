@@ -1,0 +1,12 @@
+services:
+  game:
+    build: .
+    image: moat-os:local
+    container_name: moat-os
+    ports:
+      - "127.0.0.1:4180:80"
+    restart: unless-stopped
+    volumes:
+      - ./logs:/var/log/moat-os # client-errors.log lands here on the host
+    # Default bridge: this Docker host has no free address pools for a per-project network.
+    network_mode: bridge
